@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:39:38.943101+00:00",
+  "generated_at": "2026-12-04T22:02:33.362648+00:00",
   "owner": "xodn348",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "language": "Rust",
       "name": "han",
       "pushed_at": "2026-07-31T20:44:29Z",
-      "stars": 183,
+      "stars": 184,
       "topics": [
         "compiler",
         "hangul",
@@ -18,7 +18,7 @@
         "programming-language",
         "rust"
       ],
-      "updated_at": "2026-10-09T17:50:25Z",
+      "updated_at": "2026-12-04T01:13:40Z",
       "url": "https://github.com/xodn348/han"
     },
     {
